@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">ArtSpaceGallery</string>
+
+    <string name="artwork1_title">Manto con diseños de guerreros míticos sosteniendo cabezas trofeo</string>
+    <string name="artwork1_artist">Paracas</string>
+    <string name="artwork1_year">100 a.C.-100 d.C.</string>
+
+    <string name="artwork2_title">Los funerales de Atahualpa</string>
+    <string name="artwork2_artist">Luis Montero</string>
+    <string name="artwork2_year">1867</string>
+
+    <string name="artwork3_title">El viejo San Carlos</string>
+    <string name="artwork3_artist">Teófilo Castillo</string>
+    <string name="artwork3_year">1912</string>
+
+    <string name="artwork4_title">Pisando la vida</string>
+    <string name="artwork4_artist">Rosa Villafuerte</string>
+    <string name="artwork4_year">1986</string>
+
+    <string name="previous_button">Anterior</string>
+    <string name="next_button">Siguiente</string>
+</resources>
